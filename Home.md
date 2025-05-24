@@ -26,3 +26,5 @@ Welcome to the codingroom77 wiki!
 </p>
 
 Anda tinggal rubah sendiri ya..ini hanya contoh yang sekarang saya pakai..
+untuk ikon nya anda bisa akses ke alamat berikut ini
+https://devicon.dev/
